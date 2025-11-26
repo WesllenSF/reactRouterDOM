@@ -1,0 +1,4 @@
+/* estilos básicos do conteúdo */
+section { max-width: 960px; margin: 0 auto; padding: 1rem; }
+h1 { margin: 0 0 .5rem; font-size: 1.75rem; }
+p { margin: 0 0 1rem; }
